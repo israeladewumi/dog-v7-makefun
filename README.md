@@ -1,0 +1,9 @@
+# dog-v7-makefun
+
+[![Bounty](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde) [![Rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/israeladewumi/dog-v7-makefun/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde) [![Reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/israeladewumi/dog-v7-makefun/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+
+Entry for the make.fun bounty "Your Dog's One-Line Yelp Review of Living With You" (https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde): one line, 1-199 characters, a Yelp-style review of living with its owner from the dog's point of view.
+
+The line: the owner stands in the rain box singing ABBA to the shower head every morning, the dog guards the door in case he drowns, he comes out smelling wrong, and the reviewer would rescue again. The standing v6 line (the feigned limp, healed Wednesday) ranked 438/4229 in round 6 with only the top 5 places paid; its weakest leg was dog voice, since a five-day feigned limp reads as human scheming, and its best beat sat in the fourth clause. This challenger puts the joke in the first clause, keeps the reasoning purely animal throughout, and drops food, deception and feigned injury entirely. It beat v6 on a dev set scored per the kit criteria (46 vs 44 of 50) and on held-out pairwise legs under reversed criteria against both v6 and the earlier v4 gate line.
+
+`main.py` writes the line to `/output/entry.txt` (or `ENTRY_OUT`) and verifies the written bytes match the gated line exactly.
